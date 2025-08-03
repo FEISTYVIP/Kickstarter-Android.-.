@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+  xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+  android:layout_height="wrap_content"
+  android:background="@color/discovery_drawer_header"
+  android:baselineAligned="false"
+  android:orientation="vertical">
+
+  <TextView
+    android:id="@+id/logged_out_text_view"
+    style="@style/DrawerTextView"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:foreground="@drawable/click_indicator_light"
+    android:paddingBottom="@dimen/grid_3"
+    android:paddingTop="@dimen/grid_3"
+    android:text="@string/discovery_onboarding_buttons_signup_or_login"
+    app:drawableStartCompat="@drawable/ic_face" />
+
+  <include layout="@layout/horizontal_line_1dp_view" />
+
+  <include
+      android:id="@+id/internal_tools_layout"
+      layout="@layout/internal_tools_button_view" />
+
+  <TextView
+    android:id="@+id/drawer_activity"
+    style="@style/DrawerTextView"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="@string/tabbar_activity"
+    app:drawableStartCompat="@drawable/icon__bolt" />
+
+  <TextView
+    android:id="@+id/drawer_help"
+    style="@style/DrawerTextView"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="@string/Help"
+    app:drawableStartCompat="@drawable/ic_help" />
+
+  <TextView
+      android:id="@+id/drawer_settings"
+      style="@style/DrawerTextView"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:text="@string/profile_buttons_settings"
+      app:drawableStartCompat="@drawable/ic_settings" />
+
+</LinearLayout>

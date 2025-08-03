@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/kds_support_100"
+    android:clipChildren="false"
+    android:orientation="horizontal"
+    android:padding="@dimen/grid_3">
+
+  <LinearLayout
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="@dimen/grid_4"
+    android:layout_weight="1"
+    android:orientation="vertical"
+    android:paddingTop="@dimen/grid_1">
+
+    <TextView
+      android:id="@+id/errored_backing_project_title"
+      style="@style/BodyPrimaryMedium"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_gravity="start"
+      android:layout_marginBottom="@dimen/grid_1_half"
+      android:gravity="top"
+      tools:text="zoe | juniper's FORM/S and Foundations" />
+
+    <LinearLayout
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:gravity="center_vertical"
+      android:orientation="horizontal">
+
+      <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/grid_1"
+        android:contentDescription="@string/Alert"
+        android:src="@drawable/ic_icon_alert"
+        app:tint="@color/kds_alert" />
+
+      <TextView
+        android:id="@+id/errored_backing_project_collection_date"
+        style="@style/BodyPrimary"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:includeFontPadding="false"
+        android:textColor="@color/kds_alert"
+        tools:text="6 days" />
+
+    </LinearLayout>
+  </LinearLayout>
+
+  <com.google.android.material.button.MaterialButton
+    android:id="@+id/errored_backing_manage_button"
+    style="@style/SmallButton"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:backgroundTint="@color/button_pledge_error"
+    android:text="@string/Manage" />
+
+</LinearLayout>
